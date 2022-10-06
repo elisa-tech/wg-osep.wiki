@@ -37,6 +37,7 @@
     - Configuration management, change management, requirements management, etc
     - Building and integrating the software as part of the system
     - Testing the software and systems including it
+* How do you know when you're done?
 
 # Verification 
 * How do we verify that Linux (and the other parts of the system involved) achieve these safety requirements?
