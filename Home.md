@@ -8,3 +8,4 @@ The main working group documentation will be organised and managed in the reposi
 
 * [[Process for ELISA working group activities | Process-for-ELISA-working-group-activities]]
 * [[What does a complete set of safety processes look like? | What-does-a-complete-set-of-safety-processes-look-like?]]
+* [[STPA process goals and approach | STPA-Goals-and-Approach]]
