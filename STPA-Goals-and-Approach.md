@@ -1,5 +1,3 @@
-# STPA goals and approach
-
 *What are the goals of using STPA to conduct a safety analysis relating to Linux, and how should we approach it?*
 
 ### 1) What is our assumed *system context*?
