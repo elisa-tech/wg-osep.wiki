@@ -1,3 +1,9 @@
-Minutes for weekly meetings can be found in the WG's shared folder [on Google Drive](https://docs.google.com/document/d/15oxDUVsvGFg0IIJ9RVympV8F9h0rKLAeAZCUi_L4ieY)
+Minutes for weekly OSEP meetings can be found in the WG's shared folder [on Google Drive](https://docs.google.com/document/d/15oxDUVsvGFg0IIJ9RVympV8F9h0rKLAeAZCUi_L4ieY). 
 
+Minutes for meetings since 02 Feb 2023 are also reproduced here. 
+
+* [[23-Mar-2023 | Minutes-23-March-2023]]
+* [[02-Mar-2023 | Minutes-2-March-2023]]
+* [[16-Feb-2023 | Minutes-16-Feb-2023]]
+* [[02-Feb-2023 | Minutes-2-Feb-2023]]
 
