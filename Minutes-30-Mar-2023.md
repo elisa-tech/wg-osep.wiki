@@ -4,9 +4,9 @@ Participants: Pete Brink, Igor Stoppa, Gab Paoloni, Raffaele Giannessi, Phillipp
 
 Agenda:
 
-* Review the notes that Igor posted on the list about [1] regarding his thoughts from last week (which I haven't been able to access yet)
-* Start work on (or at least plan) our next attempt to apply STPA to an aspect of Linux,
-* Decide how we want to ask for inputs and/or participation from the wider ELISA community for (2)
+1. Review the notes that Igor posted on the list about [1] regarding his thoughts from last week (which I haven't been able to access yet)
+2. Start work on (or at least plan) our next attempt to apply STPA to an aspect of Linux,
+3. Decide how we want to ask for inputs and/or participation from the wider ELISA community for (2)
 
 Notes that Igor was sharing were from LFSCS:
  https://docs.google.com/document/d/1bzLMpbYACe7HgD57AfjrR8SFRqMvP9gtKiGLCgMrKtw/edit
