@@ -19,3 +19,5 @@
   - Decide how to record results in the GitHub repo
     - YAML (using [this schema](https://gitlab.com/CodethinkLabs/stpatools/-/blob/main/doc/FORMAT.md)) for results?
     - SVG (e.g. [This version](https://drive.google.com/file/d/1bkuuG5PyuuTmKJol6MR5W1vPB5hnR1e1/view?usp=share_link) of Chris' diagram) for diagrams?
+
+* Input materials added to the OSEP [shared folder](https://drive.google.com/drive/folders/1PY1V5rtt7i6ncdrDIHVVSZfBAhAQbTfQ?usp=share_link) in Google Drive
