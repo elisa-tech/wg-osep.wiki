@@ -1,6 +1,6 @@
 Host: Paul Albertella
 
-Participants: 
+Participants: Pete Brink, Gab Paoloni
 
 Agenda: Safety Analysis framing for a specific safety mechanism
 
