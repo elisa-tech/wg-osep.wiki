@@ -4,7 +4,7 @@ Participants:
 
 Agenda: Safety Analysis framing for a specific safety mechanism
 
-Progress on related topics in in other ELISA WGs?
+Paul: Progress on related topics in in other ELISA WGs?
 
 Gab: Update on Safety Architecture WG 
 * Original goal of kernel safety analysis: Safety analysis that can be pushed upstream
