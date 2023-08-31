@@ -36,7 +36,7 @@ Sebastian - Red Hat.
 * Igor: Does not seem like a feasible solution - really requires more fundamental kernel design changes 
 CGROUPS, SE-Linux, etc add a huge amount of additional complex code that is built on this potentially unsound foundation
   - “Climbing the mirror” - sounds a bit slippery!
-* If we cannot have confidence in Linux as ‘safe’ - or prove that it is safe - is a provably safe monitor a possible answer? Monitor running on safety island (R5 - cortex M running in lockstep). 
+* If we cannot have confidence in Linux as ‘safe’ - or prove that it is safe - is a provably safe monitor a possible answer? e.g. Monitor running on safety island (R5 - pair of cortex M running in lockstep). 
 * Igor: Is it really possible for non-trivial processes to define criteria that can be monitored in this way in a timely / performant fashion?
 Would it not be simpler to try to prevent the problems happening in the first place? e.g. implement a safer memory model specifically for use by Linux. This would give a trustable basis for isolating safety processes.
 * Daniel: Perhaps Red Hat are already looking into a solution for this? We should ask Gab P.
