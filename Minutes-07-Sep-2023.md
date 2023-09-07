@@ -1,5 +1,6 @@
 Host: Paul Albertella
-Participants: 
+
+Participants: Igor Stoppa, Sebastian Hetze, Dana Vede, Daniel Krippner, Peter Brink
 
 Agenda: 
 * Confirm our intended focus on identifying and documenting failure modes associated with memory operations in the Linux kernel, and existing mechanisms and tools for detecting and preventing them
