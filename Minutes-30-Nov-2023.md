@@ -1,5 +1,5 @@
 * Host: Paul Albertella
-* Participants: Igor Stoppa, Gab Paoloni,
+* Participants: Igor Stoppa, Gab Paoloni, Daniel Krippner
 
 ## Agenda: 
 * 'Checklist of known issues' initiative
