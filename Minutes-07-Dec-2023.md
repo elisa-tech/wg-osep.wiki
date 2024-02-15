@@ -5,15 +5,15 @@
 ## Agenda: 
 
 * 'Proven in use' PR from Sebastian [1]
-- 'Test case' for a review/publish workflow
-- Discuss criteria for approval and next steps
+  - 'Test case' for a review/publish workflow
+  - Discuss criteria for approval and next steps
 * Vice-chair for OSEP?
-- Suggested new role for all ELISA WGs
-- Proxy for WG chair when unavailable (e.g. to run/attend meetings)
+  - Suggested new role for all ELISA WGs
+  - Proxy for WG chair when unavailable (e.g. to run/attend meetings)
 * Update on 'Igor's known issues list' and document
-- (We need a better name for this!)
+  - (We need a better name for this!)
 * Update on Basil
-- Example use case from Gab/Luigi?
+  - Example use case from Gab/Luigi?
 
 ## Discussion
 * Igor still hopes to publish his document before the end of the year
