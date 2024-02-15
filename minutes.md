@@ -2,12 +2,7 @@ Historical minutes for weekly OSEP meetings can be found in the WG's shared fold
 
 Minutes for meetings since 02 Feb 2023 are also reproduced here. 
 
-## Organisational Rules
-
-* [[Antitrust Policy]]
-* [[Code of Conduct]]
-* [[Zoom Meeting Policy]]
-* [ELISA Project Charter](https://elisa.tech/wp-content/uploads/sites/75/2020/08/elisa_technical_charter_082620.pdf)
+[[Organisational Rules]]
 
 ## 2024
 
