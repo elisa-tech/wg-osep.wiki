@@ -2,6 +2,11 @@ Minutes for weekly OSEP meetings can be found in the WG's shared folder [on Goog
 
 Minutes for meetings since 02 Feb 2023 are also reproduced here. 
 
+## 2024
+
+* [[15-Feb-2024 | Minutes-15-Feb-2024]]
+* [[01-Feb-2024 | Minutes-01-Feb-2024]]
+
 ## 2023
 
 * [[30-Nov-2023 | Minutes-30-Nov-2023]]
