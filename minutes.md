@@ -6,6 +6,8 @@ Minutes for meetings since 02 Feb 2023 are also reproduced here.
 
 * [[15-Feb-2024 | Minutes-15-Feb-2024]]
 * [[01-Feb-2024 | Minutes-01-Feb-2024]]
+* [[18-Jan-2024 | Minutes-18-Jan-2024]]
+* [[11-Jan-2024 | Minutes-11-Jan-2024]]
 
 ## 2023
 
