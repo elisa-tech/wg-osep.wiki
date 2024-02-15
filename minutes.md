@@ -1,6 +1,13 @@
-Minutes for weekly OSEP meetings can be found in the WG's shared folder [on Google Drive](https://docs.google.com/document/d/15oxDUVsvGFg0IIJ9RVympV8F9h0rKLAeAZCUi_L4ieY). 
+Historical minutes for weekly OSEP meetings can be found in the WG's shared folder [on Google Drive](https://docs.google.com/document/d/15oxDUVsvGFg0IIJ9RVympV8F9h0rKLAeAZCUi_L4ieY). 
 
 Minutes for meetings since 02 Feb 2023 are also reproduced here. 
+
+## Organisational Rules
+
+* [[Antitrust Policy]]
+* [[Code of Conduct]]
+* [[Zoom Meeting Policy]]
+* [ELISA Project Charter](https://elisa.tech/wp-content/uploads/sites/75/2020/08/elisa_technical_charter_082620.pdf)
 
 ## 2024
 
