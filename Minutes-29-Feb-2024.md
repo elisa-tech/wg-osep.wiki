@@ -34,10 +34,11 @@ Paul: This kind of thinking can be applied to OS responsibilities (external or i
 e.g. A watchdog could allow us to detect 
 
 Igor: Yes, but… it is not possible to do this for every responsibility of the OS
-Note that Daylight saving starts in the US March 10th
 
 The use case for us to consider for next time:
 > “I have a bash process (representing a typical process with an assigned safety function) that I would like to protect from interference with its working memory.”
 
 Hope is that we can use Basil to help record outputs of analysis in a structured way
 * Luigi: Basil should be available for us to use online by next meeting
+
+**Note that Daylight saving starts in the US March 10th, so OSEP meeting times may be out of whack until DST observances align **
