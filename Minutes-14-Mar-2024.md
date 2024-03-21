@@ -18,7 +18,7 @@ Naming for the use case
 
 Serious point: the KNU represents a set of possible interferences (with some example C code to illustrate it) - how does your use of Linux deal with these?
 
-Igor: Trying to illustrate that many of the strategies / mitigations for achieving FFI (e.g. userspace device drivers) can still be undetectably corrupted by a misbehaving piece of kernel code. The protections that do exist in the kernel to deal with this can be bypassed.
+Igor: Trying to illustrate that many of the strategies / mitigations for achieving FFI (e.g. userspace device drivers) can still be undetectably corrupted by a misbehaving piece of kernel code. There are no protections for this. There are protections designed for protecting from meaningful attacks through the process memory map, but not from corruption of the linear map by the kernel. 
 * Luigi: Doesn’t this create more fear about using Linux in safety?
 * Igor: Yes, but if we are not honest about the risks, we are not taking safety seriously
 
