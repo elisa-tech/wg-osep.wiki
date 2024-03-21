@@ -4,10 +4,10 @@ Participants: Igor Stoppa, Daniel Weingaertner, Pete Brink, Sebastian Hetze, Lui
 
 ## Agenda: 
 
-* Finish defining the 'bash use case' that OSEP will consider as a test subject for applying the safety checklist [1]
-* Topics to propose for Elisa Workshop (Lund, 4/5 June)? [2] 
-* Defining 'core' parts or functions of Linux? [3]
-* Process and criteria for adopting contributed content [4]
+* Finish defining the 'bash use case' that OSEP will consider as a test subject for applying the safety checklist
+* Topics to propose for Elisa Workshop (Lund, 4/5 June)?
+* Defining 'core' parts or functions of Linux? 
+* Process and criteria for adopting contributed content
 
 ## Discussion
 
