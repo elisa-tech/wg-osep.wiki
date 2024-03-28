@@ -5,8 +5,8 @@
 
 ## Agenda:
 * Meeting next week (Paul on vacation)
-* "Using Linux in a Safe System" PR (https://github.com/elisa-tech/wg-osep/pull/33)
-* Research Report SIL4 Datacenter
+* ["Using Linux in a Safe System" PR](https://github.com/elisa-tech/wg-osep/pull/33)
+* [Research Report SIL4 Datacenter](https://digitale-schiene-deutschland.de/Downloads/Research%20Report%20-%20SIL4%20Data%20Center.pdf)
 * Defining 'core' parts or functions of Linux?
 * Process and criteria for adopting contributed content
 
