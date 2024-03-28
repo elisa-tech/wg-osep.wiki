@@ -25,6 +25,7 @@ Research Report
 - Supports Igor’s point about “safety in spite of Linux”
 - Key takeaway: the “Basic OS” (Linux) has no safety requirements, and is intended to be a ‘swappable’ component of the RTE 
 - Example of safety, security and availability requirements solved at a broader system level, rather than the individual OS component level
+
 Igor: Strategies for achieving safety and security can be in conflict with each other
 
 Paul: Conflict between safety, security and availability requirements may be inevitable at a component level, but it may be possible to deal with this at a larger system or service level
