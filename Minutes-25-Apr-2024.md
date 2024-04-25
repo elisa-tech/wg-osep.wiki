@@ -1,4 +1,5 @@
 **Host**: Paul Albertella
+
 **Participants**: Florian Wuehr, Igor Stoppa, Pete Brink, Sebastian Hetze, Daniel Weingaertner, Mikel Azkarate, Oscar Slotosch, Michael Armbruster
 
 ## Agenda
