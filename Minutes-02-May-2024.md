@@ -48,3 +48,5 @@ If the kernel uses the linear memory map to access memory, then the protections 
 
 Consider what the effect of spatial interference might be, and what strategies might be used to detect it
 * Different types of content may be amenable (or not) to different strategies, and have performance impacts
+
+Igor's suggestion: identify which kind of memory spaces a process uses (code, stack, heap, ...), and how an interference may manifest itself on each memory space.
