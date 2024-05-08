@@ -17,4 +17,5 @@ The main working group documentation will be organised and managed in the reposi
 
 ## Safety Analysis
 
+* [[Spatial interference (kernel -> userspace) | spatial-kernel-userspace]]
 * [[Telltale | telltale-safety-analysis]]
