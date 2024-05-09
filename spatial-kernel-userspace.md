@@ -36,9 +36,16 @@ This is a work-in-progress record of the OSEP working group's analysis of the po
 
 * Freedom from interference with respect to spatial integrity
 
-5) How did we examine it?
+5) What are we excluding from scope (for this analysis)?
 
-* As described in this document
+* Hardware faults 
+    - We assume that there are external mechanisms at a hardware level to detect faults and to reduce the probability of undetected faults to an acceptable level
+    - Need to consider: 
+      - What hardware mechanisms are sufficient here? This is an assumption of use (AOU)
+      - What responsibilities might the OS have with respect to these?
+      - **Action**: Paul to document this in an issue
+* Corruption of userspace memory by other userspace processes is out of scope 
+    - We assume that the Linux memory model works as designed to prevent this
 
 ## Problem statement
 
@@ -53,3 +60,29 @@ If the kernel uses the linear memory map to access memory, then the protections 
 
 * Documents in [Contributions](https://github.com/elisa-tech/wg-osep/tree/main/Contributions)
 * [WIP addition to these](https://github.com/elisa-tech/wg-osep/pull/36)
+* [Kernel self-protection](https://www.kernel.org/doc/html/v4.14/security/self-protection.html)
+* [Investigating kernel user-space access](https://www.codethink.co.uk/articles/2020/investigating-kernel-user-space-access/)
+
+## Interference categories
+
+### Category A
+
+* Corruption of the machine code representation of the kernel / userspace binary executables in memory
+* There are several (including hardware-level) protections for this, so this is considered lower priority
+
+### Category B
+
+* Corruption of the user process address space by
+    - a kernel mode task
+    - ~a hardware fault~ - out of scope
+    - ~another userspace process~ - out of scope
+* Potentially most difficult to detect and mitigate
+* Application could take some level of responsibility for checking integrity of its data
+* Stack corruption may need to be detected by mechanisms implemented by the compiler
+
+Category C
+* Corruption of the kernel address space by 
+    - a kernel mode task
+    - ~a hardware fault~ - out of scope
+
+
