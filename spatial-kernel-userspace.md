@@ -60,8 +60,8 @@ If the kernel uses the linear memory map to access memory, then the protections 
 
 * Documents in [Contributions](https://github.com/elisa-tech/wg-osep/tree/main/Contributions)
 * [WIP addition to these](https://github.com/elisa-tech/wg-osep/pull/36)
-* [Kernel self-protection](https://www.kernel.org/doc/html/v4.14/security/self-protection.html)
-* [Investigating kernel user-space access](https://www.codethink.co.uk/articles/2020/investigating-kernel-user-space-access/)
+* [Kernel self-protection (Linux docs)](https://www.kernel.org/doc/html/v4.14/security/self-protection.html)
+* [Investigating kernel user-space access (Codethink article)](https://www.codethink.co.uk/articles/2020/investigating-kernel-user-space-access/)
 
 ## Interference categories
 
