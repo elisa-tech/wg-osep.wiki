@@ -80,7 +80,7 @@ If the kernel uses the linear memory map to access memory, then the protections 
 * Application could take some level of responsibility for checking integrity of its data
 * Stack corruption may need to be detected by mechanisms implemented by the compiler
 
-Category C
+### Category C
 * Corruption of the kernel address space by 
     - a kernel mode task
     - ~a hardware fault~ - out of scope
