@@ -1,6 +1,6 @@
-**Host**: Paul Albertella, Igor Stoppa, Vivith Parlattaya, Gabriele Paoloni, Raffaele Giannessi, Olivier Charrier
+**Host**: Paul Albertella
 
-**Participants**: 
+**Participants**: Igor Stoppa, Vivith Parlattaya, Gabriele Paoloni, Raffaele Giannessi, Olivier Charrier
 
 **Agenda:**
 
