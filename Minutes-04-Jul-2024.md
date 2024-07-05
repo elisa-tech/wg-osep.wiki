@@ -64,6 +64,6 @@ Paul: To break the points up into categories and propose a structure for us to p
 
 Lukas: What is the motivation for addressing these interferences? We should focus on specific functional property for the kernel
 
-* Paul: I assume that this means: consider the possible interferences in relation to a specific function, rather than trying to argue "freedom from interference" in the abstract.
+* **EDIT** Paul: I assume that this means: consider the possible interferences in relation to a specific function, rather than trying to argue "freedom from interference" in the abstract.
 
 Vivith: I am specifically interested in the ability of Linux to deal with potential spatial interferences - if we don’t understand the ways in which spatial interference can happen, it is difficult to frame a safety claim that is impacted by this
