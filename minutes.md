@@ -6,6 +6,7 @@ _Historical minutes for weekly OSEP meetings can be found in the WG's shared fol
 
 ## 2024
 
+* [[25-Jul-2024 | Minutes-25-Jul-2024]]
 * [[04-Jul-2024 | Minutes-04-Jul-2024]]
 * [[27-Jun-2024 | Minutes-27-Jun-2024]]
 * [[20-Jun-2024 | Minutes-20-Jun-2024]]
