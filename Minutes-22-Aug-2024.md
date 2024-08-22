@@ -14,6 +14,8 @@
 
 **Discussion**
 
+**NOTE**: No meeting next week (29th Aug)
+
 Quality discussion form TSC
 
 Pete: Quality comes from a few different things
