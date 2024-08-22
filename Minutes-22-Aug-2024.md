@@ -1,6 +1,6 @@
 **Host:** Paul Albertella
 
-**Participants:** X
+**Participants:** Pete Brink, Igor Stoppa, Olivier Charrier, Gabriele Paoloni
 
 **Agenda:**
 
