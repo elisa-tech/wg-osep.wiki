@@ -4,13 +4,10 @@
 
 **Agenda:**
 
-\- Publishing OSEP contributions material as 'official' ELISA docs
-
-\- Publishing an index of previous workshop presentations
-
-\- Fault induction by simulating corruption of data structures
-
-\- Avoiding the R word: Expectations, Assertions and Evidence
+- Publishing OSEP contributions material as 'official' ELISA docs
+- Publishing an index of previous workshop presentations
+- Fault induction by simulating corruption of data structures
+- Avoiding the R word: Expectations, Assertions and Evidence
 
 **Discussion**
 
