@@ -4,9 +4,11 @@
 
 **Agenda:**
 
-- Review Kernel self-monitoring PR
+- Review Kernel self-monitoring PR (https://github.com/elisa-tech/wg-osep/pull/44)
 
 Goal: A top-level document describing kernel self-monitoring as a set of objectives rather than describing it in terms of a specific implementation. This is intended to be used in evaluating a particular implementation of a mechanism. 
+
+Document can be viewed [here](https://github.com/elisa-tech/wg-osep/blob/1de216e34bfa8bf0bfae21d14f5e4a04f07f3a82/Contributions/Kernel_Self_Monitoring.md)
 
 Gab: Semantically correct, but missing a formalism to specify the objectives that should be met, and missing some objectives, notably about systematic capability and freedom from interference.
 
