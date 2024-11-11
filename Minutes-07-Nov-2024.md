@@ -4,11 +4,9 @@
 
 **Agenda**
 
-\- Publish previous workshop presentations
-
-\- Review and publish 'Contributions' already in OSEP repo
-
-\- Review status of PRs 
+- Publish previous workshop presentations
+- Review and publish 'Contributions' already in OSEP repo
+- Review status of PRs 
 
 **Discussion**
 
