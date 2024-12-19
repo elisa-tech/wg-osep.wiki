@@ -4,12 +4,15 @@
 
 **Agenda**
 
-New Zoom
+- Migration of ELISA meetings to new LFX Zoom system
+- Add details to workshop documentation
+- Continue discussion of 'risk of interference' approach
 
-* We are switching to a new Zoom platform for meetings starting form next year:
-  https://zoom-lfx.platform.linuxfoundation.org/meetings/elisa
+We are switching to a new Zoom platform for meetings starting form next year:
 
-The next meeting will be 9th January
+* https://zoom-lfx.platform.linuxfoundation.org/meetings/elisa
+
+The next OSEP meeting will be 9th January
 
 Igor will review the [PR from Phillipp](https://github.com/elisa-tech/wg-osep/pull/49)
 
