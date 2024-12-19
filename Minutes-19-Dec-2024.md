@@ -1,16 +1,19 @@
 **Host:** Paul Albertella
 
-**Participants:**  Igor Stoppa, Gabriele Paoloni
+**Participants:**  Igor Stoppa, Gabriele Paoloni, Vivith Parlattaya, Nagamahesh Gamidi
 
 **Agenda**
 
 New Zoom
 
-Next meeting is 9th January
+* We are switching to a new Zoom platform for meetings starting form next year:
+  https://zoom-lfx.platform.linuxfoundation.org/meetings/elisa
 
-Igor will review the PR from Phillipp
+The next meeting will be 9th January
 
-\#\# 'Risk of interference' approach
+Igor will review the [PR from Phillipp](https://github.com/elisa-tech/wg-osep/pull/49)
+
+**'Risk of interference' approach** discussed [in last meeting](https://github.com/elisa-tech/wg-osep/wiki/Minutes-21-Nov-2024)
 
 Igor: Specific point may need to be made about *not* turning on all of the available mitigations / protection features of the kernel if you can manage the risk in a different way, because these ‘deeply entangled’ features may add a level of risk themselves.
 
