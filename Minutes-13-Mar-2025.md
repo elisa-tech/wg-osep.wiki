@@ -38,7 +38,10 @@ Reviewer competencies
 - Pete: We can also use categorisation of feedback / violations to help with this:  
   - e.g. Critical, Severe, Minor, Question  
 - Exit conditions: When are we ready to proceed? Where proceed might be ‘publish as draft’ or ‘request for comment’.  
-- Might be worth looking at the RFC process
+
+Next steps: Review thes in [Pull request](https://github.com/elisa-tech/wg-osep/pull/53)
+
+- Paul: Might also be worth looking at the RFC process to see if it has anything useful we can re-use
 
 **Trustable Software Framework**
 
