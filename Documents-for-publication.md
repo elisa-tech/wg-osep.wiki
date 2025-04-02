@@ -3,7 +3,7 @@ This page will be used to keep track of documents that we are writing (or plan t
 ## Guidance for reviewing documents published by ELISA
 
 * Contributors: Pete Brink
-* Status: Planning
+* Status: [PR (reviewing)](https://github.com/elisa-tech/wg-osep/pull/53)
 
 ## Supply chain models & roles for products involving FOSS (Daniel)
 
