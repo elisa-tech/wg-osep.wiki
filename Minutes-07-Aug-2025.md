@@ -16,7 +16,7 @@
 **Notes**
 
 - Paul: Is there a topic anyone would particularly like to discuss today?  
-- Victor: What are the differences between safety and security from a process perspective, in relation to open source  
+- Victor: What are the differences between safety and security from a process perspective, in relation to open source?  
   - Security adds the complication of a possible human ‘bad actor’  
   - Does the introduction of AI mean this applies for safety too?  
 - Igor: Security concerns have a different focus: bad actors with a defined purpose in defeating security  
