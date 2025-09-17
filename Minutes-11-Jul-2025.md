@@ -9,7 +9,7 @@
     - ‘Quality’: what does this mean in the context of safety
     - How do things break & why we shouldn’t trust things
     - Can we make Trustable more relevant (in this context)?
-- Topics from Safety Critical Software track at OSS EU \[2\]
+- Topics from Safety Critical Software track at OSS EU
 - What do we mean by “Open Source Engineering Process”?
 
 **Notes**
