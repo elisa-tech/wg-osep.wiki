@@ -15,6 +15,9 @@
 [Hierarchical models of Boehm and McCall](https://erode-sengunthar.ac.in/wp-content/uploads/2023/07/Hierarchical-models-of-Boehm-and-McCall.pdf)
 
 Pete / Igor debated whether code can serve the purpose of architecture documentation.
+- https://lists.elisa.tech/g/osep/message/630
+- https://lists.elisa.tech/g/osep/message/631
+
 
 - Safety standards and similar want to see these because they, and the reviews of the documents, provide evidence that the design / architecture has been reasoned  
 - This is equivalent to a systemic / holistic review of the impact of a given change or new feature  
