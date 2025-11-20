@@ -51,6 +51,6 @@ Igor: I don’t believe that it is possible to show you have sufficient testing 
 Topics for next time:
 
 - Examples from Paul about testing and engineering hypotheses  
-- How can we more effectively share the outcomes of our discussions to the wider community
+- How can we more effectively share the outcomes of our discussions to the wider community?
 
 There will be no meeting next week (Paul on holiday)
