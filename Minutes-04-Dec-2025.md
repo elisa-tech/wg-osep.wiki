@@ -10,6 +10,8 @@
 
 **Notes**
 
+Example for discussion:
+
 [https://www.codethink.co.uk/articles/externally-verifying-linux/](https://www.codethink.co.uk/articles/externally-verifying-linux/)
 
 Igor: Did you develop these tests because you didn’t trust the upstream tests, or because they didn’t cover your test cases?
