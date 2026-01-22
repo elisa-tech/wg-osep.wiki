@@ -5,6 +5,7 @@ _Historical minutes for weekly OSEP meetings can be found in the WG's shared fol
 [[Organisational Rules]]
 
 ## 2026
+* [[22-Jan-2026 | Minutes-22-Jan-2026]]
 * [[15-Jan-2026 | Minutes-15-Jan-2026]]
 * [[08-Jan-2026 | Minutes-08-Jan-2026]]
 
