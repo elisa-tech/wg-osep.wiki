@@ -6,19 +6,14 @@
 
 Draft some material on the following topics, based on our previous discussions:
 
-\- What do we mean by 'quality' in the context of software engineering
-
-  \- Why is this so important for functional safety?
-
-\- What do we mean by an “Open Source Engineering Process”? And should this focus on processes that we:
-
-  \- would like open source projects to apply?  
-  \- can apply when using open source software in our projects?  
-  \- should be applying in our work within ELISA?
-
-\- What conclusions / consensus have we arrived at in OSEP?
-
-  \- And also in the wider ELISA community
+- What do we mean by 'quality' in the context of software engineering
+    - Why is this so important for functional safety?
+- What do we mean by an “Open Source Engineering Process”? And should this focus on processes that we:
+    - would like open source projects to apply?  
+    - can apply when using open source software in our projects?  
+    - should be applying in our work within ELISA?
+- What conclusions / consensus have we arrived at in OSEP?
+    - And also in the wider ELISA community
 
 **Notes**
 
