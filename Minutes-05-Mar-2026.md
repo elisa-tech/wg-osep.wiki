@@ -12,11 +12,11 @@ Continue drafting 'orientation' material based on our previous discussions:
 
 **Notes**
 
-## Pete: The topic here is on *engineering* process. This doesn’t limit it to software \- these are processes that can apply to systems as well \- as well as e.g. construction. The common factor is that we need to have established some parameters and goals in advance. These are conventionally translated into (formal) requirements.
+Pete: The topic here is on *engineering* process. This doesn’t limit it to software - these are processes that can apply to systems as well - as well as e.g. construction. The common factor is that we need to have established some parameters and goals in advance. These are conventionally translated into (formal) requirements.
 
-## Igor: Are test cases a type of requirement? Is there a required sequence?
+Igor: Are test cases a type of requirement? Is there a required sequence?
 
-## Paul: There are hierarchies that are useful, and where a given input requirement should sit in that hierarchy is always obvious.
+Paul: There are hierarchies that are useful, and where a given input requirement should sit in that hierarchy is always obvious.
 
 Pete: The engineering model for (modern)software is different to other engineering models because it is iterative. 
 
