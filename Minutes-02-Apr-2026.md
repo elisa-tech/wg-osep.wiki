@@ -4,7 +4,7 @@
 
 **Agenda**
 
-- What approach can we take / describe?
+- What overall approach to using Linux in safety applications can we recommend?
 
 **Notes**
 
