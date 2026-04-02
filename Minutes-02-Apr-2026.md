@@ -24,6 +24,6 @@ Victor: Would it help to use an ontology to help us to be more aligned on the te
 
 First goal:
 
-- Write a clear (relatively short) statement about the ‘state of engineering’ in Linux and our conclusion: it is pointless to try to ‘fix’ this to enable Linux to be used in safety applications; instead we should describe how to cope with that.
+- Write a clear (relatively short) statement about the ‘state of engineering’ in Linux and our conclusion: it is pointless to try to ‘fix’ this to enable Linux to be used in safety applications; instead we should describe how to cope with it.
 
 Igor will produce a draft for us to discuss / review 
