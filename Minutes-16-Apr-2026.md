@@ -68,4 +68,7 @@ Igor: The ‘contract’ idea would need a suitable ‘carrot’ to make the ups
 
 Daniel: This means that the work involved in maintenance needs to be scalable and manageable for ‘regular’ contributors.
 
-Paul: I’ll ask Pete for input on this.
+Next: 
+
+- Paul to ask Pete for review on this
+- Is this something that we could present at the ELISA workshop?
