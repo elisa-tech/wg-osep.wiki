@@ -45,7 +45,7 @@
 ***So what can we do?***
 
 - We can’t use Linux as it is, or without some additional system component, and expect it to be ‘safe enough’  
-  - (See Igor’s presentation from Amsterdam)  
+  - See [Igor’s presentation at OSS EU 2025](https://static.sched.com/hosted_files/osseu2025/5f/Identifying%20Safety%20Weaknesses%20and%20Fault%20Propagation%20in%20the%20Linux%20Kernel%20-%20Igor%20Stoppa%20-%20OS%20Summit%20Europe%202025%20.pdf) (or watch [here](https://www.youtube.com/watch?v=gW0W9YPnsjI))
 - Can a hypervisor make it safe?  
   - For some aspects, maybe, but not all  
   - Where device is provided as a passthrough, hypervisor adds little 
