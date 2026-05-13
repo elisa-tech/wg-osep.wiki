@@ -1,3 +1,5 @@
+# What overall approach to enabling Linux in safety applications can we recommend?
+
 ***How did we get here?***
 
 - People don’t want to pay for software  
