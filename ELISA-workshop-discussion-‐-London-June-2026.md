@@ -1,4 +1,19 @@
-# What overall approach to enabling Linux in safety applications can we recommend?
+## What overall approach to enabling Linux in safety applications can we recommend?
+
+### Session proposal
+
+What can we conclude from several years of discussions in the OSEP working group?  
+
+* Are the well-established uses of Linux in other contexts and domains relevant when making claims about it in safety applications?  
+* Can safety projects make claims based on the processes followed by the Linux project and other open source communities?  
+* Can ELISA encourage the Linux kernel community to adopt more rigorous processes that might strengthen such claims?  
+* Can ELISA create specific resources, such as minimal Linux configurations, which projects can use as a starting point for making claims about Linux in safety applications?
+
+OSEP are writing up our conclusions from considering these and other questions and possible approaches, and from observing the outcomes of applying or investigating these. 
+
+We will present the results of this and describe the approach(es) that we would recommend. The intention is for this to be followed by a discussion, to gather opinions and suggestions from the other working groups and the wider ELISA community. To facilitate this, we also aim to publish a draft of our conclusions and recommendations in advance of the workshop.
+
+### Draft presentation content
 
 ***How did we get here?***
 
