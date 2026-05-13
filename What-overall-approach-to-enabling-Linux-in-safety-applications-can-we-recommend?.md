@@ -6,7 +6,7 @@
   - No formal quality management  
   - Prioritising time-to-market over certainty  
 - These flaws are also present in product software development, but open source software doesn’t even pretend to follow the processes  
-  - The licenses explicitly state that make no claim that it is fit for purpose
+  - Licenses explicitly state that no claim is made that the software is fit for purpose
 
 ***What would good look like?***
 
