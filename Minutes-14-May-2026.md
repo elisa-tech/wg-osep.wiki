@@ -33,13 +33,15 @@ An alternative model uses a hypervisor to provide the necessary independence bet
 
 - Igor: But the hypervisor also needs to have a watchdog 
 
-This provides a backstop for detecting temporal interference (if
+This provides a backstop for detecting temporal interference: if the monitor doesn't pet (and respond correctly to challenges), then the watchdog is triggered
 
-- 
+- But to ensure that specific tasks are running correctly, the monitor task needs information about their scheduling
+- Paul: Approach we have explored is having realtime-scheduled tasks provide the monitor with data, but this adds an overhead
 
-EBPF is a way to monitor behaviour within the kernel
+[EBPF](https://ebpf.io/) provides a way to monitor behaviour from within the kernel
 
-- Runs within a sandbox within the kernel and has an instruction set that allows programs to be written for execution in this special environment  
+- Runs in a privileged sandbox within the kernel, which limits behaviour and what can be accessed
+- Has an defined instruction set, JIT compiler, and verification engine, allowing programs to be written for execution in this special environment  
 - Can use this as a means to monitor e.g. tasks with realtime scheduling requirements  
 - Problem: how would we know if the monitoring functionality is working?
 
