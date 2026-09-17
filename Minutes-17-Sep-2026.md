@@ -5,8 +5,15 @@
 **Agenda**
 
 - Write up our presented 'position statement' in the OSEP docs portal
+- AOB
 
 **Notes**
+
+1) Position statement
+
+I made some small updates to the introductory section, but have not found the time to make any more substantial changes. I suggest that we review the text and decide what remaining changes or additions are needed to land this PR.
+
+2) AOB
 
 Igor: I attempted to approach the kernel community with my memory solution in a different way:
 
